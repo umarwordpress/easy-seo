@@ -1,0 +1,11 @@
+{
+  "name": "easy-seo",
+  "owner": {"name": "Umar Rajput"},
+  "plugins": [
+    {
+      "name": "easy-seo",
+      "source": "./",
+      "description": "On-page, off-page, technical and local SEO in one skill, with a dependency-free site checker."
+    }
+  ]
+}

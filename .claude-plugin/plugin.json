@@ -1,0 +1,8 @@
+{
+  "name": "easy-seo",
+  "version": "1.0.0",
+  "description": "On-page, off-page, technical and local SEO in one skill, with a dependency-free site checker.",
+  "author": {"name": "Umar Rajput", "email": "hi@umarrajput.com", "url": "https://umarrajput.com"},
+  "license": "MIT",
+  "keywords": ["seo", "technical-seo", "local-seo", "on-page", "off-page", "audit"]
+}
